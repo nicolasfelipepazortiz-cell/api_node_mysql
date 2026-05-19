@@ -1,0 +1,11 @@
+CREATE DATABASE IF NOT EXISTS api_usuarios;
+
+USE api_usuarios;
+
+CREATE TABLE IF NOT EXISTS usuarios (
+  id          INT AUTO_INCREMENT PRIMARY KEY,
+  nombre      VARCHAR(100)  NOT NULL,
+  correo      VARCHAR(150)  UNIQUE NOT NULL,
+  password    VARCHAR(255)  NOT NULL,
+  created_at  TIMESTAMP     DEFAULT CURRENT_TIMESTAMP
+);
